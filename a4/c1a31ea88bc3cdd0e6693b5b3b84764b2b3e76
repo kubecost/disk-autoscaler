@@ -1,0 +1,19 @@
+go.mod
+  s_564dce2a0fd51a::t_f9099ec6af5941 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a4c1a31ea88bc3cdd0e6693b5b3b84764b2b3e76",
+  "prompts": {},
+  "sessions": {
+    "s_564dce2a0fd51a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b7d42812-c93e-472f-a559-755081d293e7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "jesse goodier <31039225+jessegoodier@users.noreply.github.com>"
+    }
+  }
+}
