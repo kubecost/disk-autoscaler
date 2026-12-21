@@ -1,0 +1,16 @@
+.github/workflows/ci-checks.yaml
+  h_cca6aa2712613d 22
+.github/workflows/release.yaml
+  h_cca6aa2712613d 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "70ab8aea35a5b3600e28a3cf060832e966667d94",
+  "prompts": {},
+  "humans": {
+    "h_cca6aa2712613d": {
+      "author": "jesse goodier <31039225+jessegoodier@users.noreply.github.com>"
+    }
+  }
+}
